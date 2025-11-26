@@ -5,6 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    image: laravel52-app-php71
     container_name: laravel52-app
     restart: unless-stopped
     working_dir: /var/www
@@ -37,7 +38,7 @@ services:
       MYSQL_PASSWORD: laravel
       MYSQL_USER: laravel
     ports:
-      - "3306:3306"
+      - "3307:3306"
     volumes:
       - dbdata:/var/lib/mysql
     networks:
